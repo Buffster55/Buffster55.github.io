@@ -1,0 +1,5 @@
+.site-header nav { flex-wrap: wrap; align-items: center; }
+.site-header .languages { display: inline-flex; align-items: center; gap: .55rem; white-space: nowrap; }
+.languages [aria-current="page"] { color: var(--gold); font-weight: 750; }
+.game-language { color: var(--muted); font-size: .84rem; margin-bottom: 1.25rem; }
+@media (max-width: 950px) { .site-header nav { gap: 3px 16px; } }
